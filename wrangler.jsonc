@@ -5,7 +5,7 @@
   "compatibility_date": "2025-11-01",
   "workers_dev": true,
   "preview_urls": false,
-  "kv_namespaces": [{ "binding": "KV" }],
+     "kv_namespaces": [{ "binding": "KV", "id": "d39cd1a45cc348219a1a2e2011ed2839" }],
   "triggers": { "crons": ["* * * * *"] },
   "observability": { "enabled": false }
 }
